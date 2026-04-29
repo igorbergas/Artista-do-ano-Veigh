@@ -1,0 +1,229 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: linear-gradient(to bottom, #860202, #000000);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  animation: slideDown 1s ease;
+}
+
+header h1 {
+  font-size: 40px;
+  letter-spacing: 2px;
+}
+
+header p {
+  opacity: 0.8;
+}
+
+/* SECTIONS */
+
+section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+/* TITULOS */
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: white;
+  display: block;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+
+/* GALERIA */
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* CARROSSEL */
+
+.carrossel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.horizontal .galeria {
+  flex-wrap: nowrap;
+  overflow: hidden;
+  width: 800px;
+  scroll-behavior: smooth;
+}
+
+.horizontal img {
+  min-width: 250px;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* SETAS */
+
+.seta {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  font-size: 30px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.seta:hover {
+  background: #860202;
+  transform: scale(1.1);
+}
+
+.esquerda {
+  left: -20px;
+}
+
+.direita {
+  right: -20px;
+}
+
+/* IMAGENS */
+
+.vertical img {
+  width: 150px;
+  height: 250px;
+  object-fit: cover;
+}
+
+img {
+  border-radius: 10px;
+  transition: 0.4s;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8);
+}
+
+/* FORM */
+
+.formulario form {
+  max-width: 400px;
+  margin: auto;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+form textarea {
+  height: 100px;
+  resize: none;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #860202;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #b30000;
+  transform: translateY(-2px);
+}
+
+/* VIDEOS */
+
+.videos-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+video {
+  width: 480px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  transition: 0.3s;
+}
+
+video:hover {
+  transform: scale(1.02);
+}
+
+/* ANIMAÇÕES */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

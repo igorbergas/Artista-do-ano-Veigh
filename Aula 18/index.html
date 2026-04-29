@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artista do Ano</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Artista do Ano</h1>
+      <p>Thiago Veigh</p>
+    </header>
+
+    <section class="horizontal">
+      <h2>Imagens Horizontais</h2>
+
+      <div class="carrossel">
+        <button class="seta esquerda" onclick="voltar()">❮</button>
+
+        <div class="galeria horizontal" id="carrossel">
+          <img src="veigh1.jpg" />
+          <img src="veigh2.jpg" />
+          <img src="veigh3.png" />
+          <img src="veigh4.jpg" />
+          <img src="veigh5.jpg" />
+          <img src="veigh6.jpg" />
+        </div>
+
+        <button class="seta direita" onclick="avancar()">❯</button>
+      </div>
+    </section>
+
+    <section class="vertical">
+      <h2>Imagens Verticais</h2>
+
+      <div class="galeria">
+        <img src="veigh1.jpg" />
+        <img src="veigh2.jpg" />
+        <img src="veigh3.png" />
+        <img src="veigh4.jpg" />
+        <img src="veigh5.jpg" />
+        <img src="veigh6.jpg" />
+      </div>
+    </section>
+
+    <section class="formulario">
+      <h2>Formulário de Contato</h2>
+
+      <form>
+        <label>Nome</label>
+        <input type="text" required />
+
+        <label>Email</label>
+        <input type="email" required />
+
+        <label>Mensagem</label>
+        <textarea required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section class="videos">
+      <h2>Vídeos</h2>
+
+      <div class="videos-container">
+        <video controls>
+          <source
+            src="YTDown_YouTube_VEIGH-Talvez-Voce-Precise-de-Mim-Clipe-O_Media_V2M1Xx50arE_001_1080p.mp4"
+          />
+        </video>
+
+        <video controls>
+          <source
+            src="YTDown_YouTube_VEIGH-Artista-Generico-Eu-Venci-o-Mundo_Media_3JeHfhW9uWU_001_1080p.mp4"
+          />
+        </video>
+      </div>
+    </section>
+
+    <script>
+      const carrossel = document.getElementById("carrossel");
+
+      function avancar() {
+        carrossel.scrollBy({
+          left: 300,
+          behavior: "smooth",
+        });
+      }
+
+      function voltar() {
+        carrossel.scrollBy({
+          left: -300,
+          behavior: "smooth",
+        });
+      }
+    </script>
+    <footer>
+      <p>&copy; 2026 Artista do Ano. Thiago Veigh!.</p>
+    </footer>
+  </body>
+</html>
